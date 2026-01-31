@@ -1,0 +1,22 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 31 Jan 2026 21:21:28 at https://dsathemes.com/html/r_eine_1.1/files/demo-1.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qiC1%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://dsathemes.com/html/r_eine_1.1/files/demo-1.html -O1 "C:\My Web Sites\beauty" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:23:24	Warning: 	Retry after error -4 (No data (connection closed)) at link https://dsathemes.com/html/r_eine_1.1/files/images/gallery/woman_03.jpg (from https://dsathemes.com/html/r_eine_1.1/files/demo-1.html)
+21:23:25	Error: 	"Not Found" (404) at link https://dsathemes.com/html/r_eine_1.1/files/css/owl.video.play.png (from https://dsathemes.com/html/r_eine_1.1/files/css/owl.carousel.min.css)
+21:23:25	Error: 	"Not Found" (404) at link https://dsathemes.com/html/r_eine_1.1/files/images/banner-3.jpg (from https://dsathemes.com/html/r_eine_1.1/files/css/style.css)
+21:23:25	Error: 	"Not Found" (404) at link https://dsathemes.com/html/r_eine_1.1/files/images/banner-4.jpg (from https://dsathemes.com/html/r_eine_1.1/files/css/style.css)
+21:23:25	Error: 	"Not Found" (404) at link https://dsathemes.com/html/r_eine_1.1/files/images/banner-bg-black.jpg (from https://dsathemes.com/html/r_eine_1.1/files/css/style.css)
+21:23:25	Error: 	"Not Found" (404) at link https://dsathemes.com/html/r_eine_1.1/files/images/banner-bg-beige.jpg (from https://dsathemes.com/html/r_eine_1.1/files/css/style.css)
+21:23:25	Warning: 	Retry after error -4 (No data (connection closed)) at link https://dsathemes.com/html/r_eine_1.1/files/images/faqs-page.jpg (from https://dsathemes.com/html/r_eine_1.1/files/css/style.css)
+21:23:25	Error: 	"Not Found" (404) at link https://dsathemes.com/html/r_eine_1.1/files/images/modal_nail.jpg (from https://dsathemes.com/html/r_eine_1.1/files/css/style.css)
+21:23:25	Warning: 	Retry after error -4 (No data (connection closed)) at link https://dsathemes.com/html/r_eine_1.1/files/images/slider/slide-13.jpg (from https://dsathemes.com/html/r_eine_1.1/files/demo-3.html)
+21:23:25	Error: 	"Not Found" (404) at link https://dsathemes.com/html/r_eine_1.1/files/images/logo-white-mails.png (from https://dsathemes.com/html/r_eine_1.1/files/pricing-3.html)
+21:23:25	Warning: 	Retry after error -4 (No data (connection closed)) at link https://dsathemes.com/html/r_eine_1.1/files/images/blog/img-04.jpg (from https://dsathemes.com/html/r_eine_1.1/files/blog-listing.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 59 seconds : 270 links scanned, 258 files written (17715979 bytes overall), 258 files updated [15013135 bytes received at 126160 bytes/sec], 3807678 bytes transferred using HTTP compression in 68 files, ratio 23%, 14.2 requests per connection
+(7 errors, 4 warnings, 0 messages)
